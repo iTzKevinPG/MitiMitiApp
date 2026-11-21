@@ -1,4 +1,28 @@
 {
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "miti-miti-kevinpgs-projects.vercel.app"
+        }
+      ],
+      "destination": "https://mitimiti.itzkevindev.tech/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "miti-miti-git-main-kevinpgs-projects.vercel.app"
+        }
+      ],
+      "destination": "https://mitimiti.itzkevindev.tech/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

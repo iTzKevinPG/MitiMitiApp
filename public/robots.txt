@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Pantallas de cada evento: privadas, solo se indexa la portada.
+Disallow: /events/
+
+Sitemap: https://mitimiti.itzkevindev.tech/sitemap.xml
